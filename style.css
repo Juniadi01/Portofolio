@@ -1,0 +1,44 @@
+/* Smooth scroll untuk navigasi */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Efek animasi fade saat halaman muncul */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover animasi halus untuk tombol dan link */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Sedikit efek glow untuk foto profil */
+.profile-img {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+}
+
+/* Navbar shadow biar kelihatan elegan */
+nav {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Atur jarak saat scroll ke section agar tidak ketutupan navbar */
+section {
+  scroll-margin-top: 50px; /* sesuaikan tinggi navbar kamu (misal 80–100px) */
+}
+
+/* ✨ Tambahan efek spesial */
+.fade-in-slow {
+  transition-duration: 1.2s;
+}
+.fade-in-fast {
+  transition-duration: 0.5s;
+}
